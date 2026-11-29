@@ -1,4 +1,4 @@
-### P=NP
+### Senior Software Engineer at Volvo Group · TypeScript, AWS, AI agents
 
 <!--
 **mehrdad-shokri/mehrdad-shokri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
