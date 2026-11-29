@@ -1,5 +1,8 @@
-### Senior Software Engineer at Volvo Group · TypeScript, AWS, AI agents
-
+### Hi, I'm Mehrdad
+Senior Software Engineer at Volvo Group in Gothenburg.
+- I build event-driven backend systems on AWS in TypeScript, and the React frontends on top of them.
+- I work spec-first with AI coding agents, at work and in my own projects.
+- Most of my recent work is private. More at https://mehrdad.ai
 <!--
 **mehrdad-shokri/mehrdad-shokri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
